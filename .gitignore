@@ -1,0 +1,12 @@
+# 构建产物与本地工具链缓存
+android/build/
+android/app/build/
+*.keystore
+*.idsig
+ios-legacy/.theos/
+ios-legacy/packages/
+ios-legacy/build/
+ios/build/
+.theos-toolchain/
+ios/MakasounderMobile.xcodeproj/xcuserdata/
+ios/MakasounderMobile.xcodeproj/project.xcworkspace/xcuserdata/

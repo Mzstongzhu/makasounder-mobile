@@ -1,0 +1,83 @@
+name: iOS IPA
+
+on:
+  push:
+    paths:
+      - 'ios/**'
+      - '.github/workflows/ios-ipa.yml'
+  pull_request:
+    paths:
+      - 'ios/**'
+  workflow_dispatch:
+
+jobs:
+  build-ipa:
+    name: Build iOS IPA (macOS runner)
+    runs-on: macos-15
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: ios
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: |
+          ls -d /Applications/Xcode*.app 2>/dev/null || true
+          # 优先选 Xcode 16（支持 iOS 12 部署目标且兼容本工程）
+          for x in /Applications/Xcode_16.4.app /Applications/Xcode_16.3.app /Applications/Xcode_16.2.app /Applications/Xcode_16.1.app /Applications/Xcode_16.app; do
+            if [ -d "$x" ]; then
+              sudo xcode-select -s "$x"
+              break
+            fi
+          done
+          xcodebuild -version
+          xcode-select -p
+
+      - name: Build app
+        run: |
+          set -o pipefail
+          mkdir -p build
+          xcodebuild \
+            -project MakasounderMobile.xcodeproj \
+            -scheme MakasounderMobile \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGN_ENTITLEMENTS="" \
+            DEVELOPMENT_TEAM="" \
+            build 2>&1 | tee build/xcodebuild.log
+
+      - name: Package IPA
+        run: |
+          set -euo pipefail
+          APP="build/DerivedData/Build/Products/Release-iphoneos/MakasounderMobile.app"
+          test -d "$APP"
+          # 先做 ad-hoc 签名，便于 Sideloadly / AltStore / TrollStore 重签或安装；
+          # 不是 App Store / 开发证书签名，不能直接装到未越狱的普通设备。
+          codesign --force --deep --sign - "$APP" || true
+          rm -rf build/Payload build/MakasounderMobile-1.0.0.ipa
+          mkdir -p build/Payload
+          cp -R "$APP" build/Payload/
+          (cd build && zip -qry MakasounderMobile-1.0.0.ipa Payload)
+          ls -lh build/MakasounderMobile-1.0.0.ipa
+          unzip -l build/MakasounderMobile-1.0.0.ipa | head -20
+
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: MakasounderMobile-ipa
+          path: ios/build/MakasounderMobile-1.0.0.ipa
+          if-no-files-found: error
+
+      - name: Upload build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: xcodebuild-log
+          path: ios/build/xcodebuild.log
+          if-no-files-found: ignore

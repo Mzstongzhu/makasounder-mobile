@@ -1,0 +1,9 @@
+Package: com.makasounder.mobile
+Name: MAKASOUNDER
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: MAKASOUNDER 移动版（旧设备 iOS 原生 Objective-C 版，兼容 iOS 7.0+，armv7 + arm64）
+Maintainer: MAKASOUNDER
+Author: MAKASOUNDER
+Section: Multimedia
+Depends: firmware (>= 7.0)

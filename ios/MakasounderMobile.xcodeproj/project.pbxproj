@@ -1,0 +1,305 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		59852057CE28A0BC7E392930 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60DABD7D058ACA2668C8204A /* AppDelegate.swift */; };
+		F77024E474877965BAF6423A /* MainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8097697929572FF48C3886F2 /* MainViewController.swift */; };
+		B0E39271FF6C3E8731085EFA /* SettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9869FA596CBF3EEB72D65D8C /* SettingsViewController.swift */; };
+		69A74E1383B31E1F1BC4131C /* LyricMakerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26D03703C54C07F140ACEB64 /* LyricMakerViewController.swift */; };
+		6D8EDB16A345BFFF163244F3 /* PlayerEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49D2118585E0A2D5854603D0 /* PlayerEngine.swift */; };
+		D3B9AF8C4CA4E05E08A9E83E /* FloatingBallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BDED31B8C34F5B35398DDCB /* FloatingBallView.swift */; };
+		601DDB74FF4537E1083FD7EB /* PluginManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C41EBEFE349764A9BAA6208 /* PluginManager.swift */; };
+		F8E61B9B803C140DBD8302A9 /* OnlineService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B289FC1196C52578FC1114D6 /* OnlineService.swift */; };
+		0750706307B0E5723DCED3D5 /* TagReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAA90BF131B49F836C133C28 /* TagReader.swift */; };
+		D20FD4C61E319FBBDE90B7E4 /* Lyrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EF84C6F00C95BBC5866DE32 /* Lyrics.swift */; };
+		89F0EE4B5FCA66C21C69186E /* PlaybackLogic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EEDFAE6DD67C525E8D01A1D /* PlaybackLogic.swift */; };
+		061FA67757523AA30EDA7D92 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BB22A8429EB83FA4256AB0F /* Models.swift */; };
+		F44169C035FB6A6D8FECEF95 /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FEF48262F2B244B0E98D03B /* Settings.swift */; };
+		401742E6309AB33C3D712610 /* Utilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = F925078A6FF5B22FA3633233 /* Utilities.swift */; };
+		D375D82DE88F512C4531A2D9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AE0EFE8DEB58B05FDE5A1FAA /* Assets.xcassets */; };
+		A05FB62D1D0770C1E1E0E30F /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 00FF85DD4D320CC3680053AB /* LaunchScreen.storyboard */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		60DABD7D058ACA2668C8204A /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		8097697929572FF48C3886F2 /* MainViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewController.swift; sourceTree = "<group>"; };
+		9869FA596CBF3EEB72D65D8C /* SettingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewController.swift; sourceTree = "<group>"; };
+		26D03703C54C07F140ACEB64 /* LyricMakerViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LyricMakerViewController.swift; sourceTree = "<group>"; };
+		49D2118585E0A2D5854603D0 /* PlayerEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerEngine.swift; sourceTree = "<group>"; };
+		2BDED31B8C34F5B35398DDCB /* FloatingBallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingBallView.swift; sourceTree = "<group>"; };
+		3C41EBEFE349764A9BAA6208 /* PluginManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PluginManager.swift; sourceTree = "<group>"; };
+		B289FC1196C52578FC1114D6 /* OnlineService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineService.swift; sourceTree = "<group>"; };
+		DAA90BF131B49F836C133C28 /* TagReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagReader.swift; sourceTree = "<group>"; };
+		4EF84C6F00C95BBC5866DE32 /* Lyrics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lyrics.swift; sourceTree = "<group>"; };
+		9EEDFAE6DD67C525E8D01A1D /* PlaybackLogic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackLogic.swift; sourceTree = "<group>"; };
+		8BB22A8429EB83FA4256AB0F /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		8FEF48262F2B244B0E98D03B /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		F925078A6FF5B22FA3633233 /* Utilities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Utilities.swift; sourceTree = "<group>"; };
+		AE0EFE8DEB58B05FDE5A1FAA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		00FF85DD4D320CC3680053AB /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		CDBA001CADE66EA2B1A0AD2D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		E787AF3DD81FA9B97A2082EA /* MakasounderMobile.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MakasounderMobile.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DE619E812E28CECAD32D7C18 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0125C06993FFD39C208A1A3B = {
+			isa = PBXGroup;
+			children = (
+				0F114A0C9AEBEF3FED72C52F /* MakasounderMobile */,
+				D846FA1FAA888BF0FFAD8FEA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0F114A0C9AEBEF3FED72C52F /* MakasounderMobile */ = {
+			isa = PBXGroup;
+			children = (
+				60DABD7D058ACA2668C8204A /* AppDelegate.swift */,
+				8097697929572FF48C3886F2 /* MainViewController.swift */,
+				9869FA596CBF3EEB72D65D8C /* SettingsViewController.swift */,
+				26D03703C54C07F140ACEB64 /* LyricMakerViewController.swift */,
+				49D2118585E0A2D5854603D0 /* PlayerEngine.swift */,
+				2BDED31B8C34F5B35398DDCB /* FloatingBallView.swift */,
+				3C41EBEFE349764A9BAA6208 /* PluginManager.swift */,
+				B289FC1196C52578FC1114D6 /* OnlineService.swift */,
+				DAA90BF131B49F836C133C28 /* TagReader.swift */,
+				4EF84C6F00C95BBC5866DE32 /* Lyrics.swift */,
+				9EEDFAE6DD67C525E8D01A1D /* PlaybackLogic.swift */,
+				8BB22A8429EB83FA4256AB0F /* Models.swift */,
+				8FEF48262F2B244B0E98D03B /* Settings.swift */,
+				F925078A6FF5B22FA3633233 /* Utilities.swift */,
+				AE0EFE8DEB58B05FDE5A1FAA /* Assets.xcassets */,
+				00FF85DD4D320CC3680053AB /* LaunchScreen.storyboard */,
+				CDBA001CADE66EA2B1A0AD2D /* Info.plist */,
+			);
+			path = MakasounderMobile;
+			sourceTree = "<group>";
+		};
+		D846FA1FAA888BF0FFAD8FEA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E787AF3DD81FA9B97A2082EA /* MakasounderMobile.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AAF4A8711B8FCCB15A1C7376 /* MakasounderMobile */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ECB71CDCC553DAA2A04F9C58 /* Build configuration list for PBXNativeTarget "MakasounderMobile" */;
+			buildPhases = (
+				6F7A4343FB4609D73145E16E /* Sources */,
+				DE619E812E28CECAD32D7C18 /* Frameworks */,
+				DADEDDAF0CA56572B41A60AA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MakasounderMobile;
+			productName = MakasounderMobile;
+			productReference = E787AF3DD81FA9B97A2082EA /* MakasounderMobile.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DEB10A0C2DD8F8831008081E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1400;
+				LastUpgradeCheck = 1400;
+				TargetAttributes = {
+					AAF4A8711B8FCCB15A1C7376 = {
+						CreatedOnToolsVersion = 14.0;
+					};
+				};
+			};
+			buildConfigurationList = 127AD82AC88C6CD42403B939 /* Build configuration list for PBXProject "MakasounderMobile" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = zh_CN;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				zh_CN,
+				en,
+				Base,
+			);
+			mainGroup = 0125C06993FFD39C208A1A3B;
+			productRefGroup = D846FA1FAA888BF0FFAD8FEA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AAF4A8711B8FCCB15A1C7376 /* MakasounderMobile */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DADEDDAF0CA56572B41A60AA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D375D82DE88F512C4531A2D9 /* Assets.xcassets in Resources */,
+				A05FB62D1D0770C1E1E0E30F /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6F7A4343FB4609D73145E16E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				59852057CE28A0BC7E392930 /* AppDelegate.swift in Sources */,
+				F77024E474877965BAF6423A /* MainViewController.swift in Sources */,
+				B0E39271FF6C3E8731085EFA /* SettingsViewController.swift in Sources */,
+				69A74E1383B31E1F1BC4131C /* LyricMakerViewController.swift in Sources */,
+				6D8EDB16A345BFFF163244F3 /* PlayerEngine.swift in Sources */,
+				D3B9AF8C4CA4E05E08A9E83E /* FloatingBallView.swift in Sources */,
+				601DDB74FF4537E1083FD7EB /* PluginManager.swift in Sources */,
+				F8E61B9B803C140DBD8302A9 /* OnlineService.swift in Sources */,
+				0750706307B0E5723DCED3D5 /* TagReader.swift in Sources */,
+				D20FD4C61E319FBBDE90B7E4 /* Lyrics.swift in Sources */,
+				89F0EE4B5FCA66C21C69186E /* PlaybackLogic.swift in Sources */,
+				061FA67757523AA30EDA7D92 /* Models.swift in Sources */,
+				F44169C035FB6A6D8FECEF95 /* Settings.swift in Sources */,
+				401742E6309AB33C3D712610 /* Utilities.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		875891C729A2D891955C1B12 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			};
+			name = Debug;
+		};
+		8DBBC623281403B5344AC409 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			};
+			name = Release;
+		};
+		B5EF4CB5B8D53972B070ACFE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_BITCODE = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MakasounderMobile/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.makasounder.mobile;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+			};
+			name = Debug;
+		};
+		09D03DAEDBB02023C9D09392 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_BITCODE = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MakasounderMobile/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.makasounder.mobile;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		127AD82AC88C6CD42403B939 /* Build configuration list for PBXProject "MakasounderMobile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				875891C729A2D891955C1B12 /* Debug */,
+				8DBBC623281403B5344AC409 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ECB71CDCC553DAA2A04F9C58 /* Build configuration list for PBXNativeTarget "MakasounderMobile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B5EF4CB5B8D53972B070ACFE /* Debug */,
+				09D03DAEDBB02023C9D09392 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DEB10A0C2DD8F8831008081E /* Project object */;
+}
