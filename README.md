@@ -8,6 +8,8 @@ MAKASOUNDER 是一个**独立的手机端音乐播放器开源项目**，包含 
 
 设计理念：**原生控件、无 Electron / 无 WebView、轻量、离线优先、只连接用户自行配置的服务器**。采用 **WTFPL v2** 开源（见 [`LICENSE`](LICENSE)），许可边界与免责见 [`docs/LICENSING.md`](docs/LICENSING.md) 与 [`DISCLAIMER.md`](DISCLAIMER.md)。
 
+本软件及Readme文档由Hunyuan AI Flash和我这个测试者呈现
+
 ---
 
 ## 目录结构
